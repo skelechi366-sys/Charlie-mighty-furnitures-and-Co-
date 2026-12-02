@@ -55,14 +55,21 @@ footer{background:#0f0f0f;color:#666;text-align:center;padding:28px;font-size:13
   margin: 5px 0 10px;
 }
 .card button {
-  background: #111;
+  background: #22c55e;
   color: white;
   border: none;
-  padding: 12px 20px;
-  border-radius: 8px;
-  font-size: 16px;
-  width: 100%;
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  width: auto;
+  display: inline-block;
+  margin: 0 auto 14px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
 }
+.card button:hover {
+  background: #16a34a;
+}
+
 h2 {
   text-align: center;
   font-size: 24px;
