@@ -103,3 +103,37 @@ h2 {
   margin: 6px auto 16px !important;
   box-shadow: 0 4px 12px rgba(34, 197, 94, 0.3) !important;
 }
+/* View Full + WhatsApp - matching pills */
+.card button {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: auto !important;
+  padding: 8px 22px !important;
+  border-radius: 999px !important;
+  background: #111 !important;
+  color: white !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  border: none !important;
+  margin: 6px auto 8px !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important;
+}
+.card button:hover {
+  background: #333 !important;
+}
+
+.card .whatsapp {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: auto !important;
+  padding: 8px 22px !important;
+  border-radius: 999px !important;
+  background: #22c55e !important;
+  color: white !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  margin: 6px auto 16px !important;
+  box-shadow: 0 4px 12px rgba(34, 197, 94, 0.3) !important;
+}
