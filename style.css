@@ -137,26 +137,3 @@ h2 {
   margin: 6px auto 16px !important;
   box-shadow: 0 4px 12px rgba(34, 197, 94, 0.3) !important;
 }
-
-img, video{
-  max-width: 100%;
-  height: auto;
-  display: block;
-}
-
-/* Shrink that big office photo and video */
-.hero img, .hero video, .about img, .banner img{
-  width: 100%;
-  max-width: 600px;
-  height: 250px;
-  object-fit: cover;
-  margin: 0 auto;
-  border-radius: 12px;
-}
-
-/* Make all product cards same size */
-.card img{
-  width: 100%;
-  height: 220px;
-  object-fit: cover;
-}
